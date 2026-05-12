@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641660813385",
+    "project_id": "kreedaankana-bb285",
+    "storage_bucket": "kreedaankana-bb285.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641660813385:android:af1598f4e6cd48ed9bff98",
+        "android_client_info": {
+          "package_name": "com.example.kreedaankana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_8MT-iwFbkpX8LM5FItrwIuBO8r0eHPg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
